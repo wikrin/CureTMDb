@@ -26,6 +26,11 @@
         "season_number": 2,
         "name": "第二季",
         "episode_count": 24
+      },
+      {
+        "season_number": 3,
+        "name": "第三季",
+        "episode_count": 24
       }
     ]
   },
@@ -91,7 +96,7 @@
         "season_number": 3,
         "name": "死灭回游",
         "episode_count": 24
-    }
+      }
     ]
   },
   "30984": {
@@ -106,6 +111,36 @@
         "season_number": 1,
         "name": "本篇",
         "episode_count": 366
+      }
+    ]
+  },
+  "283428": {
+    "name": "冰之城墙",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "第一季",
+        "episode_count": 14
+      },
+      {
+        "season_number": 2,
+        "name": "第二季",
+        "episode_count": 13
+      }
+    ]
+  },
+  "278043": {
+    "name": "正相反的你与我",
+    "seasons": [
+      {
+        "season_number": 1,
+        "name": "第一季",
+        "episode_count": 12
+      },
+      {
+        "season_number": 2,
+        "name": "第二季",
+        "episode_count": 13
       }
     ]
   }
